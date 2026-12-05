@@ -1,0 +1,104 @@
+{
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI & LLMs",
+      "count": 6
+    },
+    {
+      "id": "auth-db",
+      "name": "Auth & Databases",
+      "count": 6
+    },
+    {
+      "id": "payments",
+      "name": "Payments & E-Commerce",
+      "count": 5
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "count": 5
+    },
+    {
+      "id": "maps-geo",
+      "name": "Maps & Geocoding",
+      "count": 6
+    },
+    {
+      "id": "anime",
+      "name": "Anime & Manga",
+      "count": 6
+    },
+    {
+      "id": "movies-tv",
+      "name": "Movies & TV",
+      "count": 5
+    },
+    {
+      "id": "music",
+      "name": "Music & Audio",
+      "count": 5
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Currency",
+      "count": 5
+    },
+    {
+      "id": "crypto",
+      "name": "Cryptocurrency",
+      "count": 5
+    },
+    {
+      "id": "science",
+      "name": "Science & Space",
+      "count": 6
+    },
+    {
+      "id": "books",
+      "name": "Books & Literature",
+      "count": 5
+    },
+    {
+      "id": "news-wiki",
+      "name": "News & Knowledge",
+      "count": 5
+    },
+    {
+      "id": "devtools",
+      "name": "Developer Tools",
+      "count": 6
+    },
+    {
+      "id": "email-push",
+      "name": "Email, SMS & Push",
+      "count": 5
+    },
+    {
+      "id": "storage-media",
+      "name": "Cloud Storage & Media",
+      "count": 5
+    },
+    {
+      "id": "games",
+      "name": "Games & Trivia",
+      "count": 6
+    },
+    {
+      "id": "food-health",
+      "name": "Food, Recipes & Health",
+      "count": 5
+    },
+    {
+      "id": "animals",
+      "name": "Animals & Nature",
+      "count": 5
+    },
+    {
+      "id": "mock",
+      "name": "Mock & Test Data",
+      "count": 6
+    }
+  ]
+}

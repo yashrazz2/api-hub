@@ -1,0 +1,1848 @@
+{
+  "apis": [
+    {
+      "id": "gemini-api",
+      "name": "Google Gemini API",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Multimodal text, image, audio, and code generation models.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs",
+      "sampleEndpoint": "https://generativelanguage.googleapis.com/v1beta/models",
+      "tags": [
+        "llm",
+        "ai",
+        "vision",
+        "gemini"
+      ]
+    },
+    {
+      "id": "openai-api",
+      "name": "OpenAI API",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Text generation, embeddings, speech-to-text, and image generation.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Pay-as-you-go",
+      "docsUrl": "https://platform.openai.com/docs/api-reference",
+      "sampleEndpoint": "https://api.openai.com/v1/models",
+      "tags": [
+        "llm",
+        "gpt",
+        "embeddings",
+        "ai"
+      ]
+    },
+    {
+      "id": "anthropic-api",
+      "name": "Anthropic Claude API",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Claude models for reasoning, coding, and tool use.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Pay-as-you-go",
+      "docsUrl": "https://docs.anthropic.com/en/api/getting-started",
+      "sampleEndpoint": "https://api.anthropic.com/v1/messages",
+      "tags": [
+        "llm",
+        "claude",
+        "ai"
+      ]
+    },
+    {
+      "id": "groq-api",
+      "name": "Groq Cloud API",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Fast OpenAI-compatible inference for Llama and Mixtral.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://console.groq.com/docs/overview",
+      "sampleEndpoint": "https://api.groq.com/openai/v1/models",
+      "tags": [
+        "llm",
+        "llama",
+        "fast",
+        "inference"
+      ]
+    },
+    {
+      "id": "mistral-api",
+      "name": "Mistral AI API",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Open and commercial language and embedding models.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://docs.mistral.ai/",
+      "sampleEndpoint": "https://api.mistral.ai/v1/models",
+      "tags": [
+        "llm",
+        "mistral",
+        "embeddings"
+      ]
+    },
+    {
+      "id": "huggingface-api",
+      "name": "Hugging Face Inference",
+      "category": "ai",
+      "categoryName": "AI & LLMs",
+      "description": "Run thousands of open-source NLP, vision, and audio models.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://huggingface.co/docs/api-inference/index",
+      "sampleEndpoint": "https://huggingface.co/api/models?limit=5",
+      "tags": [
+        "ml",
+        "models",
+        "open-source"
+      ]
+    },
+    {
+      "id": "supabase-api",
+      "name": "Supabase",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Hosted PostgreSQL with instant REST/GraphQL, Auth, and RLS.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://supabase.com/docs",
+      "sampleEndpoint": "https://supabase.com/docs/guides/api",
+      "tags": [
+        "postgres",
+        "database",
+        "auth",
+        "rls"
+      ]
+    },
+    {
+      "id": "firebase-api",
+      "name": "Firebase",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Authentication, Cloud Firestore, Hosting, and Cloud Functions.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Spark Free Plan",
+      "docsUrl": "https://firebase.google.com/docs",
+      "sampleEndpoint": "https://firebase.google.com/docs/reference/rest/auth",
+      "tags": [
+        "firestore",
+        "auth",
+        "nosql"
+      ]
+    },
+    {
+      "id": "clerk-api",
+      "name": "Clerk",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Drop-in user auth, OAuth, sessions, and React/Next.js UI.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "10,000 MAU Free",
+      "docsUrl": "https://clerk.com/docs",
+      "sampleEndpoint": "https://clerk.com/docs/reference/backend-api",
+      "tags": [
+        "auth",
+        "login",
+        "oauth"
+      ]
+    },
+    {
+      "id": "appwrite-api",
+      "name": "Appwrite",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Open-source backend for Auth, Databases, Storage, and Functions.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Cloud Tier",
+      "docsUrl": "https://appwrite.io/docs",
+      "sampleEndpoint": "https://appwrite.io/docs/references/cloud/client-web/account",
+      "tags": [
+        "baas",
+        "database",
+        "auth"
+      ]
+    },
+    {
+      "id": "turso-api",
+      "name": "Turso (libSQL)",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Edge-hosted SQLite databases with HTTP/REST access.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Starter Plan",
+      "docsUrl": "https://docs.turso.tech/api-reference/introduction",
+      "sampleEndpoint": "https://docs.turso.tech/sdk/http/reference",
+      "tags": [
+        "sqlite",
+        "sql",
+        "edge",
+        "database"
+      ]
+    },
+    {
+      "id": "upstash-redis",
+      "name": "Upstash Redis",
+      "category": "auth-db",
+      "categoryName": "Auth & Databases",
+      "description": "Serverless Redis with a REST API for rate limiting and caching.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://upstash.com/docs/redis/features/restapi",
+      "sampleEndpoint": "https://upstash.com/docs/redis/overall/getstarted",
+      "tags": [
+        "redis",
+        "cache",
+        "rate-limit"
+      ]
+    },
+    {
+      "id": "razorpay-api",
+      "name": "Razorpay API",
+      "category": "payments",
+      "categoryName": "Payments & E-Commerce",
+      "description": "UPI, cards, netbanking, subscriptions, and HMAC webhooks for India.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Test Mode Free",
+      "docsUrl": "https://razorpay.com/docs/api/",
+      "sampleEndpoint": "https://api.razorpay.com/v1/orders",
+      "tags": [
+        "upi",
+        "india",
+        "payments",
+        "webhooks"
+      ]
+    },
+    {
+      "id": "stripe-api",
+      "name": "Stripe API",
+      "category": "payments",
+      "categoryName": "Payments & E-Commerce",
+      "description": "Global payments, checkout sessions, billing, and webhooks.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Test Mode Free",
+      "docsUrl": "https://docs.stripe.com/api",
+      "sampleEndpoint": "https://api.stripe.com/v1/checkout/sessions",
+      "tags": [
+        "payments",
+        "billing",
+        "subscriptions"
+      ]
+    },
+    {
+      "id": "paypal-api",
+      "name": "PayPal Developer API",
+      "category": "payments",
+      "categoryName": "Payments & E-Commerce",
+      "description": "REST APIs for global checkout, orders, payouts, and invoicing.",
+      "auth": "OAuth",
+      "cors": "No",
+      "freeTier": "Sandbox Free",
+      "docsUrl": "https://developer.paypal.com/docs/api/overview/",
+      "sampleEndpoint": "https://developer.paypal.com/docs/api/orders/v2/",
+      "tags": [
+        "payments",
+        "checkout",
+        "oauth"
+      ]
+    },
+    {
+      "id": "lemonsqueezy-api",
+      "name": "Lemon Squeezy API",
+      "category": "payments",
+      "categoryName": "Payments & E-Commerce",
+      "description": "Merchant of record for SaaS subscriptions and digital downloads.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Test Mode Free",
+      "docsUrl": "https://docs.lemonsqueezy.com/api",
+      "sampleEndpoint": "https://api.lemonsqueezy.com/v1/products",
+      "tags": [
+        "saas",
+        "subscriptions",
+        "digital"
+      ]
+    },
+    {
+      "id": "fakestore-api",
+      "name": "Fake Store API",
+      "category": "payments",
+      "categoryName": "Payments & E-Commerce",
+      "description": "Free e-commerce REST API with products, categories, and carts.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://fakestoreapi.com/docs",
+      "sampleEndpoint": "https://fakestoreapi.com/products?limit=3",
+      "tags": [
+        "ecommerce",
+        "products",
+        "cart"
+      ]
+    },
+    {
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "category": "weather",
+      "categoryName": "Weather",
+      "description": "Hourly and daily weather forecasts worldwide with no API key.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free (Non-commercial)",
+      "docsUrl": "https://open-meteo.com/en/docs",
+      "sampleEndpoint": "https://api.open-meteo.com/v1/forecast?latitude=25.5941&longitude=85.1376&current_weather=true",
+      "tags": [
+        "weather",
+        "forecast",
+        "temperature"
+      ]
+    },
+    {
+      "id": "open-meteo-aqi",
+      "name": "Open-Meteo Air Quality",
+      "category": "weather",
+      "categoryName": "Weather",
+      "description": "PM2.5, PM10, UV index, and hourly air quality forecasts.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free (Non-commercial)",
+      "docsUrl": "https://open-meteo.com/en/docs/air-quality-api",
+      "sampleEndpoint": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.5941&longitude=85.1376&current=pm2_5,pm10",
+      "tags": [
+        "aqi",
+        "pollution",
+        "air-quality"
+      ]
+    },
+    {
+      "id": "openweathermap",
+      "name": "OpenWeatherMap",
+      "category": "weather",
+      "categoryName": "Weather",
+      "description": "Current weather, 5-day forecasts, alerts, and weather maps.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "1,000 calls/day Free",
+      "docsUrl": "https://openweathermap.org/api",
+      "sampleEndpoint": "https://api.openweathermap.org/data/2.5/weather",
+      "tags": [
+        "weather",
+        "forecast",
+        "climate"
+      ]
+    },
+    {
+      "id": "weatherapi",
+      "name": "WeatherAPI.com",
+      "category": "weather",
+      "categoryName": "Weather",
+      "description": "Real-time weather, astronomy, timezone, and 14-day forecasts.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "1M calls/mo Free",
+      "docsUrl": "https://www.weatherapi.com/docs/",
+      "sampleEndpoint": "https://api.weatherapi.com/v1/current.json",
+      "tags": [
+        "weather",
+        "forecast",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "7timer",
+      "name": "7Timer! Weather",
+      "category": "weather",
+      "categoryName": "Weather",
+      "description": "Numerical weather forecasts focused on astronomy and civil weather.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.7timer.info/doc.php",
+      "sampleEndpoint": "https://www.7timer.info/bin/astro.php?lon=85.14&lat=25.59&ac=0&unit=metric&output=json",
+      "tags": [
+        "weather",
+        "astronomy",
+        "forecast"
+      ]
+    },
+    {
+      "id": "nominatim-osm",
+      "name": "OpenStreetMap Nominatim",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Free forward and reverse geocoding from OpenStreetMap.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free (1 req/sec)",
+      "docsUrl": "https://nominatim.org/release-docs/latest/api/Overview/",
+      "sampleEndpoint": "https://nominatim.openstreetmap.org/search?q=Patna&format=json&limit=2",
+      "tags": [
+        "maps",
+        "geocoding",
+        "address"
+      ]
+    },
+    {
+      "id": "rest-countries",
+      "name": "REST Countries",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Country names, flags, currencies, languages, and capitals.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://restcountries.com/",
+      "sampleEndpoint": "https://restcountries.com/v3.1/name/japan",
+      "tags": [
+        "countries",
+        "flags",
+        "geography"
+      ]
+    },
+    {
+      "id": "zippopotam",
+      "name": "Zippopotam.us",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Lookup city, state, and coordinates from postal/PIN codes.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.zippopotam.us/",
+      "sampleEndpoint": "https://api.zippopotam.us/in/800024",
+      "tags": [
+        "pincode",
+        "zipcode",
+        "postal"
+      ]
+    },
+    {
+      "id": "photon-komoot",
+      "name": "Photon Geocoder",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Fast autocomplete address and place search built on OpenStreetMap.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://photon.komoot.io/",
+      "sampleEndpoint": "https://photon.komoot.io/api/?q=Patna&limit=3",
+      "tags": [
+        "autocomplete",
+        "places",
+        "osm"
+      ]
+    },
+    {
+      "id": "ipapi-co",
+      "name": "ipapi.co Geolocation",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Lookup country, city, timezone, and currency from an IP address.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "1,000 req/day Free",
+      "docsUrl": "https://ipapi.co/api/",
+      "sampleEndpoint": "https://ipapi.co/json/",
+      "tags": [
+        "ip",
+        "geolocation",
+        "timezone"
+      ]
+    },
+    {
+      "id": "osrm-routing",
+      "name": "OSRM Routing API",
+      "category": "maps-geo",
+      "categoryName": "Maps & Geocoding",
+      "description": "Open-source driving, walking, and cycling route directions.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Demo Server Free",
+      "docsUrl": "https://project-osrm.org/docs/v5.24.0/api/",
+      "sampleEndpoint": "https://router.project-osrm.org/route/v1/driving/85.1376,25.5941;85.1000,25.6200?overview=false",
+      "tags": [
+        "directions",
+        "routing",
+        "distance"
+      ]
+    },
+    {
+      "id": "jikan-api",
+      "name": "Jikan API (MyAnimeList)",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "REST API for MyAnimeList anime, manga, characters, and seasons.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://docs.api.jikan.moe/",
+      "sampleEndpoint": "https://api.jikan.moe/v4/anime?q=frieren&limit=3",
+      "tags": [
+        "anime",
+        "manga",
+        "mal"
+      ]
+    },
+    {
+      "id": "anilist-api",
+      "name": "AniList GraphQL API",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "Official GraphQL API for anime, manga, and user lists.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free (90 req/min)",
+      "docsUrl": "https://docs.anilist.co/",
+      "sampleEndpoint": "https://graphql.anilist.co",
+      "tags": [
+        "anime",
+        "manga",
+        "graphql"
+      ]
+    },
+    {
+      "id": "kitsu-api",
+      "name": "Kitsu Anime API",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "JSON:API backend for anime, manga, episodes, and ratings.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://kitsu.docs.apiary.io/",
+      "sampleEndpoint": "https://kitsu.io/api/edge/anime?filter[text]=naruto&page[limit]=3",
+      "tags": [
+        "anime",
+        "manga",
+        "episodes"
+      ]
+    },
+    {
+      "id": "nekos-best",
+      "name": "Nekos.best API",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "Safe-for-work anime reaction GIFs and character artwork.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://docs.nekos.best/",
+      "sampleEndpoint": "https://nekos.best/api/v2/smile?amount=2",
+      "tags": [
+        "anime",
+        "gifs",
+        "reactions"
+      ]
+    },
+    {
+      "id": "waifu-pics",
+      "name": "Waifu.pics API",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "SFW anime image endpoints for avatars and reaction cards.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://waifu.pics/docs",
+      "sampleEndpoint": "https://api.waifu.pics/sfw/happy",
+      "tags": [
+        "anime",
+        "images",
+        "sfw"
+      ]
+    },
+    {
+      "id": "trace-moe",
+      "name": "trace.moe API",
+      "category": "anime",
+      "categoryName": "Anime & Manga",
+      "description": "Identify the anime episode and timestamp from a screenshot.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://soruly.github.io/trace.moe-api/#/",
+      "sampleEndpoint": "https://api.trace.moe/me",
+      "tags": [
+        "anime",
+        "search",
+        "scene"
+      ]
+    },
+    {
+      "id": "tmdb-api",
+      "name": "TMDB API",
+      "category": "movies-tv",
+      "categoryName": "Movies & TV",
+      "description": "Movies, TV shows, cast credits, trailers, and poster images.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free (Non-commercial)",
+      "docsUrl": "https://developer.themoviedb.org/docs",
+      "sampleEndpoint": "https://api.themoviedb.org/3/trending/movie/week",
+      "tags": [
+        "movies",
+        "tv",
+        "posters"
+      ]
+    },
+    {
+      "id": "tvmaze-api",
+      "name": "TVMaze API",
+      "category": "movies-tv",
+      "categoryName": "Movies & TV",
+      "description": "TV show search, episode schedules, and cast info with no key.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.tvmaze.com/api",
+      "sampleEndpoint": "https://api.tvmaze.com/search/shows?q=dark",
+      "tags": [
+        "tv",
+        "shows",
+        "episodes"
+      ]
+    },
+    {
+      "id": "omdb-api",
+      "name": "OMDb API",
+      "category": "movies-tv",
+      "categoryName": "Movies & TV",
+      "description": "Movie and series ratings, plots, actors, and IMDb metadata.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "1,000 req/day Free",
+      "docsUrl": "https://www.omdbapi.com/",
+      "sampleEndpoint": "https://www.omdbapi.com/?t=Inception",
+      "tags": [
+        "movies",
+        "imdb",
+        "ratings"
+      ]
+    },
+    {
+      "id": "ghibli-api",
+      "name": "Studio Ghibli API",
+      "category": "movies-tv",
+      "categoryName": "Movies & TV",
+      "description": "Catalog of Studio Ghibli films, characters, and locations.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://ghibliapi.vercel.app/",
+      "sampleEndpoint": "https://ghibliapi.vercel.app/films?limit=3",
+      "tags": [
+        "ghibli",
+        "films",
+        "movies"
+      ]
+    },
+    {
+      "id": "trakt-api",
+      "name": "Trakt API",
+      "category": "movies-tv",
+      "categoryName": "Movies & TV",
+      "description": "Track watched movies/episodes, trending lists, and ratings.",
+      "auth": "OAuth",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://trakt.docs.apiary.io/",
+      "sampleEndpoint": "https://api.trakt.tv/movies/trending",
+      "tags": [
+        "movies",
+        "watchlist",
+        "tv"
+      ]
+    },
+    {
+      "id": "itunes-search",
+      "name": "iTunes Search API",
+      "category": "music",
+      "categoryName": "Music & Audio",
+      "description": "Search songs, albums, artists, and 30-second audio previews.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html",
+      "sampleEndpoint": "https://itunes.apple.com/search?term=lofi&entity=song&limit=3",
+      "tags": [
+        "music",
+        "songs",
+        "audio",
+        "previews"
+      ]
+    },
+    {
+      "id": "musicbrainz-api",
+      "name": "MusicBrainz API",
+      "category": "music",
+      "categoryName": "Music & Audio",
+      "description": "Open music encyclopedia for artists, releases, and recordings.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://musicbrainz.org/doc/MusicBrainz_API",
+      "sampleEndpoint": "https://musicbrainz.org/ws/2/artist?query=radwimps&fmt=json&limit=3",
+      "tags": [
+        "music",
+        "metadata",
+        "artists"
+      ]
+    },
+    {
+      "id": "spotify-api",
+      "name": "Spotify Web API",
+      "category": "music",
+      "categoryName": "Music & Audio",
+      "description": "Playlists, user library, track audio features, and search.",
+      "auth": "OAuth",
+      "cors": "Yes",
+      "freeTier": "Free Developer App",
+      "docsUrl": "https://developer.spotify.com/documentation/web-api",
+      "sampleEndpoint": "https://api.spotify.com/v1/browse/new-releases",
+      "tags": [
+        "music",
+        "playlists",
+        "spotify"
+      ]
+    },
+    {
+      "id": "lrclib-api",
+      "name": "LRCLIB Lyrics API",
+      "category": "music",
+      "categoryName": "Music & Audio",
+      "description": "Free plain and synced (.lrc) song lyrics lookup.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://lrclib.net/docs",
+      "sampleEndpoint": "https://lrclib.net/api/search?q=suzume",
+      "tags": [
+        "lyrics",
+        "lrc",
+        "music"
+      ]
+    },
+    {
+      "id": "freesound-api",
+      "name": "Freesound API",
+      "category": "music",
+      "categoryName": "Music & Audio",
+      "description": "Search Creative Commons sound effects and audio samples.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://freesound.org/docs/api/",
+      "sampleEndpoint": "https://freesound.org/apiv2/search/text/",
+      "tags": [
+        "sfx",
+        "audio",
+        "samples"
+      ]
+    },
+    {
+      "id": "frankfurter-api",
+      "name": "Frankfurter Exchange Rates",
+      "category": "finance",
+      "categoryName": "Finance & Currency",
+      "description": "Current and historical ECB foreign exchange rates.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://frankfurter.dev/",
+      "sampleEndpoint": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=INR,JPY",
+      "tags": [
+        "currency",
+        "forex",
+        "inr",
+        "jpy"
+      ]
+    },
+    {
+      "id": "exchangerate-open",
+      "name": "ExchangeRate-API (Open)",
+      "category": "finance",
+      "categoryName": "Finance & Currency",
+      "description": "Daily currency conversion rates for 160+ currencies.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Open Endpoint",
+      "docsUrl": "https://www.exchangerate-api.com/docs/free",
+      "sampleEndpoint": "https://open.er-api.com/v6/latest/USD",
+      "tags": [
+        "currency",
+        "usd",
+        "inr"
+      ]
+    },
+    {
+      "id": "alphavantage-api",
+      "name": "Alpha Vantage",
+      "category": "finance",
+      "categoryName": "Finance & Currency",
+      "description": "Stock quotes, forex, commodities, and technical indicators.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "25 req/day Free",
+      "docsUrl": "https://www.alphavantage.co/documentation/",
+      "sampleEndpoint": "https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=demo",
+      "tags": [
+        "stocks",
+        "finance",
+        "market"
+      ]
+    },
+    {
+      "id": "finnhub-api",
+      "name": "Finnhub Stock API",
+      "category": "finance",
+      "categoryName": "Finance & Currency",
+      "description": "Real-time stock prices, company news, and market calendars.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://finnhub.io/docs/api",
+      "sampleEndpoint": "https://finnhub.io/api/v1/quote",
+      "tags": [
+        "stocks",
+        "market",
+        "finance"
+      ]
+    },
+    {
+      "id": "twelvedata-api",
+      "name": "Twelve Data API",
+      "category": "finance",
+      "categoryName": "Finance & Currency",
+      "description": "Stocks, forex, and ETFs time-series market data.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "800 req/day Free",
+      "docsUrl": "https://twelvedata.com/docs",
+      "sampleEndpoint": "https://api.twelvedata.com/time_series",
+      "tags": [
+        "stocks",
+        "forex",
+        "etf"
+      ]
+    },
+    {
+      "id": "coingecko-api",
+      "name": "CoinGecko API",
+      "category": "crypto",
+      "categoryName": "Cryptocurrency",
+      "description": "Live cryptocurrency prices, market caps, and historical charts.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Demo Free Tier",
+      "docsUrl": "https://docs.coingecko.com/reference/introduction",
+      "sampleEndpoint": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd,inr",
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "prices"
+      ]
+    },
+    {
+      "id": "coincap-api",
+      "name": "CoinCap API",
+      "category": "crypto",
+      "categoryName": "Cryptocurrency",
+      "description": "Real-time crypto asset pricing and market volume data.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://docs.coincap.io/",
+      "sampleEndpoint": "https://api.coincap.io/v2/assets?limit=3",
+      "tags": [
+        "crypto",
+        "assets",
+        "market"
+      ]
+    },
+    {
+      "id": "coinpaprika-api",
+      "name": "CoinPaprika API",
+      "category": "crypto",
+      "categoryName": "Cryptocurrency",
+      "description": "Coin tickers, global market stats, and exchange listings.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://api.coinpaprika.com/",
+      "sampleEndpoint": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "tickers"
+      ]
+    },
+    {
+      "id": "coinbase-rates",
+      "name": "Coinbase Exchange Rates",
+      "category": "crypto",
+      "categoryName": "Cryptocurrency",
+      "description": "Public spot and exchange rates for crypto and fiat pairs.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://docs.cdp.coinbase.com/coinbase-app/docs/welcome",
+      "sampleEndpoint": "https://api.coinbase.com/v2/exchange-rates?currency=BTC",
+      "tags": [
+        "crypto",
+        "btc",
+        "rates"
+      ]
+    },
+    {
+      "id": "mempool-space",
+      "name": "mempool.space Bitcoin API",
+      "category": "crypto",
+      "categoryName": "Cryptocurrency",
+      "description": "Live Bitcoin blocks, mempool fees, and transaction lookup.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://mempool.space/docs/api/rest",
+      "sampleEndpoint": "https://mempool.space/api/v1/fees/recommended",
+      "tags": [
+        "bitcoin",
+        "blockchain",
+        "fees"
+      ]
+    },
+    {
+      "id": "nasa-api",
+      "name": "NASA Open APIs",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "Astronomy Picture of the Day, Mars Rover photos, and asteroids.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free (DEMO_KEY)",
+      "docsUrl": "https://api.nasa.gov/",
+      "sampleEndpoint": "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
+      "tags": [
+        "space",
+        "nasa",
+        "astronomy"
+      ]
+    },
+    {
+      "id": "spacex-api",
+      "name": "SpaceX REST API",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "SpaceX launches, rockets, capsules, and launchpads.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://github.com/r-spacex/SpaceX-API",
+      "sampleEndpoint": "https://api.spacexdata.com/v4/launches/latest",
+      "tags": [
+        "space",
+        "rockets",
+        "launches"
+      ]
+    },
+    {
+      "id": "spaceflight-news",
+      "name": "Spaceflight News API",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "Latest spaceflight articles, blogs, and launch reports.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://api.spaceflightnewsapi.net/v4/docs/",
+      "sampleEndpoint": "https://api.spaceflightnewsapi.net/v4/articles/?limit=3",
+      "tags": [
+        "space",
+        "news",
+        "rockets"
+      ]
+    },
+    {
+      "id": "sunrise-sunset",
+      "name": "Sunrise-Sunset API",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "Sunrise, sunset, twilight, and day length for any coordinates.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://sunrise-sunset.org/api",
+      "sampleEndpoint": "https://api.sunrise-sunset.org/json?lat=25.5941&lng=85.1376&formatted=0",
+      "tags": [
+        "sun",
+        "astronomy",
+        "time"
+      ]
+    },
+    {
+      "id": "usgs-earthquake",
+      "name": "USGS Earthquake API",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "Real-time global earthquake feeds in GeoJSON format.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "sampleEndpoint": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=3",
+      "tags": [
+        "earthquakes",
+        "geology",
+        "geojson"
+      ]
+    },
+    {
+      "id": "gbif-species",
+      "name": "GBIF Species API",
+      "category": "science",
+      "categoryName": "Science & Space",
+      "description": "Global biodiversity database for species taxonomy and occurrences.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://techdocs.gbif.org/en/openapi/",
+      "sampleEndpoint": "https://api.gbif.org/v1/species/match?name=Panthera%20tigris",
+      "tags": [
+        "biology",
+        "species",
+        "nature"
+      ]
+    },
+    {
+      "id": "open-library",
+      "name": "Open Library API",
+      "category": "books",
+      "categoryName": "Books & Literature",
+      "description": "Search millions of books, authors, ISBNs, and cover images.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://openlibrary.org/developers/api",
+      "sampleEndpoint": "https://openlibrary.org/search.json?q=clean+code&limit=3",
+      "tags": [
+        "books",
+        "isbn",
+        "library"
+      ]
+    },
+    {
+      "id": "gutendex",
+      "name": "Gutendex (Project Gutenberg)",
+      "category": "books",
+      "categoryName": "Books & Literature",
+      "description": "Metadata and download links for 70,000+ public domain e-books.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://gutendex.com/",
+      "sampleEndpoint": "https://gutendex.com/books/?search=sherlock",
+      "tags": [
+        "books",
+        "ebooks",
+        "public-domain"
+      ]
+    },
+    {
+      "id": "google-books",
+      "name": "Google Books API",
+      "category": "books",
+      "categoryName": "Books & Literature",
+      "description": "Search book descriptions, previews, ISBNs, and thumbnails.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://developers.google.com/books/docs/v1/using",
+      "sampleEndpoint": "https://www.googleapis.com/books/v1/volumes?q=javascript&maxResults=3",
+      "tags": [
+        "books",
+        "isbn",
+        "google"
+      ]
+    },
+    {
+      "id": "free-dictionary",
+      "name": "Free Dictionary API",
+      "category": "books",
+      "categoryName": "Books & Literature",
+      "description": "Word definitions, phonetics, audio pronunciations, and synonyms.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://dictionaryapi.dev/",
+      "sampleEndpoint": "https://api.dictionaryapi.dev/api/v2/entries/en/resilient",
+      "tags": [
+        "dictionary",
+        "words",
+        "english"
+      ]
+    },
+    {
+      "id": "datamuse-api",
+      "name": "Datamuse Word API",
+      "category": "books",
+      "categoryName": "Books & Literature",
+      "description": "Word-finding API for rhymes, synonyms, and autocomplete.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.datamuse.com/api/",
+      "sampleEndpoint": "https://api.datamuse.com/words?ml=resilient&max=5",
+      "tags": [
+        "words",
+        "synonyms",
+        "rhymes"
+      ]
+    },
+    {
+      "id": "wikipedia-rest",
+      "name": "Wikipedia REST API",
+      "category": "news-wiki",
+      "categoryName": "News & Knowledge",
+      "description": "Article summaries, thumbnails, and On This Day historical facts.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://en.wikipedia.org/api/rest_v1/",
+      "sampleEndpoint": "https://en.wikipedia.org/api/rest_v1/page/summary/JavaScript",
+      "tags": [
+        "wiki",
+        "encyclopedia",
+        "knowledge"
+      ]
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News API",
+      "category": "news-wiki",
+      "categoryName": "News & Knowledge",
+      "description": "Official Firebase REST API for top, new, and best tech stories.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://github.com/HackerNews/API",
+      "sampleEndpoint": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "tags": [
+        "news",
+        "tech",
+        "stories"
+      ]
+    },
+    {
+      "id": "devto-api",
+      "name": "DEV.to (Forem) API",
+      "category": "news-wiki",
+      "categoryName": "News & Knowledge",
+      "description": "Fetch developer articles, tags, and user profiles.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://developers.forem.com/api",
+      "sampleEndpoint": "https://dev.to/api/articles?per_page=3",
+      "tags": [
+        "articles",
+        "dev",
+        "blogs"
+      ]
+    },
+    {
+      "id": "guardian-api",
+      "name": "The Guardian Open Platform",
+      "category": "news-wiki",
+      "categoryName": "News & Knowledge",
+      "description": "Search news articles, sections, and headlines from The Guardian.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Developer Key",
+      "docsUrl": "https://open-platform.theguardian.com/documentation/",
+      "sampleEndpoint": "https://content.guardianapis.com/search?api-key=test",
+      "tags": [
+        "news",
+        "journalism",
+        "headlines"
+      ]
+    },
+    {
+      "id": "gnews-api",
+      "name": "GNews API",
+      "category": "news-wiki",
+      "categoryName": "News & Knowledge",
+      "description": "Live news headlines and article search across countries and languages.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "100 req/day Free",
+      "docsUrl": "https://gnews.io/docs/v4",
+      "sampleEndpoint": "https://gnews.io/api/v4/top-headlines",
+      "tags": [
+        "news",
+        "headlines",
+        "india"
+      ]
+    },
+    {
+      "id": "github-rest",
+      "name": "GitHub REST API",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Public user profiles, repositories, commits, releases, and gists.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "60 req/hr (5,000 w/ token)",
+      "docsUrl": "https://docs.github.com/en/rest",
+      "sampleEndpoint": "https://api.github.com/users/yashrazz2",
+      "tags": [
+        "git",
+        "github",
+        "repos"
+      ]
+    },
+    {
+      "id": "npm-registry",
+      "name": "npm Registry API",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Inspect npm package metadata, versions, and dependencies.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
+      "sampleEndpoint": "https://registry.npmjs.org/zod/latest",
+      "tags": [
+        "npm",
+        "packages",
+        "javascript"
+      ]
+    },
+    {
+      "id": "pypi-json",
+      "name": "PyPI JSON API",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Inspect Python package releases, versions, and dependencies.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://warehouse.pypa.io/api-reference/json.html",
+      "sampleEndpoint": "https://pypi.org/pypi/fastapi/json",
+      "tags": [
+        "python",
+        "pypi",
+        "packages"
+      ]
+    },
+    {
+      "id": "shields-io",
+      "name": "Shields.io Badges",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Dynamic SVG badges for GitHub READMEs and build status.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://shields.io/",
+      "sampleEndpoint": "https://img.shields.io/badge/status-live-0f766e",
+      "tags": [
+        "badges",
+        "readme",
+        "svg"
+      ]
+    },
+    {
+      "id": "qr-server",
+      "name": "QR Code Generator API",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Generate PNG or SVG QR codes on the fly via GET params.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://goqr.me/api/",
+      "sampleEndpoint": "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://github.com/yashrazz2",
+      "tags": [
+        "qr",
+        "images",
+        "generator"
+      ]
+    },
+    {
+      "id": "jsdelivr-api",
+      "name": "jsDelivr CDN Data API",
+      "category": "devtools",
+      "categoryName": "Developer Tools",
+      "description": "Query npm/GitHub package versions and CDN file listings.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.jsdelivr.com/docs/data.jsdelivr.com",
+      "sampleEndpoint": "https://data.jsdelivr.com/v1/packages/npm/lottie-web",
+      "tags": [
+        "cdn",
+        "npm",
+        "stats"
+      ]
+    },
+    {
+      "id": "resend-api",
+      "name": "Resend Email API",
+      "category": "email-push",
+      "categoryName": "Email, SMS & Push",
+      "description": "Transactional email API for OTPs, receipts, and alerts.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "3,000 emails/mo Free",
+      "docsUrl": "https://resend.com/docs",
+      "sampleEndpoint": "https://api.resend.com/emails",
+      "tags": [
+        "email",
+        "smtp",
+        "otp"
+      ]
+    },
+    {
+      "id": "brevo-api",
+      "name": "Brevo Transactional API",
+      "category": "email-push",
+      "categoryName": "Email, SMS & Push",
+      "description": "Transactional emails, SMS alerts, and contact management.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "300 emails/day Free",
+      "docsUrl": "https://developers.brevo.com/",
+      "sampleEndpoint": "https://api.brevo.com/v3/smtp/email",
+      "tags": [
+        "email",
+        "sms",
+        "notifications"
+      ]
+    },
+    {
+      "id": "emailjs-api",
+      "name": "EmailJS",
+      "category": "email-push",
+      "categoryName": "Email, SMS & Push",
+      "description": "Send contact-form emails directly from frontend JS without a backend.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "200 emails/mo Free",
+      "docsUrl": "https://www.emailjs.com/docs/",
+      "sampleEndpoint": "https://api.emailjs.com/api/v1.0/email/send",
+      "tags": [
+        "email",
+        "forms",
+        "frontend"
+      ]
+    },
+    {
+      "id": "ntfy-api",
+      "name": "ntfy Push Notifications",
+      "category": "email-push",
+      "categoryName": "Email, SMS & Push",
+      "description": "Send instant push notifications to phone or desktop via HTTP POST.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Public Server",
+      "docsUrl": "https://docs.ntfy.sh/",
+      "sampleEndpoint": "https://docs.ntfy.sh/publish/",
+      "tags": [
+        "push",
+        "alerts",
+        "iot"
+      ]
+    },
+    {
+      "id": "twilio-api",
+      "name": "Twilio SMS & WhatsApp API",
+      "category": "email-push",
+      "categoryName": "Email, SMS & Push",
+      "description": "Programmable SMS, OTP verification, voice, and WhatsApp messaging.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "Free Trial Credits",
+      "docsUrl": "https://www.twilio.com/docs/usage/api",
+      "sampleEndpoint": "https://api.twilio.com/2010-04-01",
+      "tags": [
+        "sms",
+        "whatsapp",
+        "otp"
+      ]
+    },
+    {
+      "id": "cloudinary-api",
+      "name": "Cloudinary Upload API",
+      "category": "storage-media",
+      "categoryName": "Cloud Storage & Media",
+      "description": "Image/video uploads with WebP optimization and CDN.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "25 Credits/mo Free",
+      "docsUrl": "https://cloudinary.com/documentation/image_upload_api_reference",
+      "sampleEndpoint": "https://cloudinary.com/documentation",
+      "tags": [
+        "images",
+        "upload",
+        "webp"
+      ]
+    },
+    {
+      "id": "uploadthing-api",
+      "name": "UploadThing",
+      "category": "storage-media",
+      "categoryName": "Cloud Storage & Media",
+      "description": "Type-safe file uploads for React and Next.js apps.",
+      "auth": "API Key",
+      "cors": "No",
+      "freeTier": "2 GB Free",
+      "docsUrl": "https://docs.uploadthing.com/",
+      "sampleEndpoint": "https://docs.uploadthing.com/api-reference/server",
+      "tags": [
+        "upload",
+        "nextjs",
+        "files"
+      ]
+    },
+    {
+      "id": "unsplash-api",
+      "name": "Unsplash API",
+      "category": "storage-media",
+      "categoryName": "Cloud Storage & Media",
+      "description": "Search high-resolution stock photography with attribution metadata.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "50 req/hr Demo",
+      "docsUrl": "https://unsplash.com/documentation",
+      "sampleEndpoint": "https://api.unsplash.com/photos/random",
+      "tags": [
+        "photos",
+        "images",
+        "stock"
+      ]
+    },
+    {
+      "id": "pexels-api",
+      "name": "Pexels API",
+      "category": "storage-media",
+      "categoryName": "Cloud Storage & Media",
+      "description": "Free curated stock photos and short videos.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "200 req/hr Free",
+      "docsUrl": "https://www.pexels.com/api/documentation/",
+      "sampleEndpoint": "https://api.pexels.com/v1/curated",
+      "tags": [
+        "photos",
+        "videos",
+        "stock"
+      ]
+    },
+    {
+      "id": "picsum-photos",
+      "name": "Lorem Picsum",
+      "category": "storage-media",
+      "categoryName": "Cloud Storage & Media",
+      "description": "Quick placeholder photo URLs with custom width/height.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://picsum.photos/",
+      "sampleEndpoint": "https://picsum.photos/v2/list?page=1&limit=3",
+      "tags": [
+        "images",
+        "placeholder",
+        "photos"
+      ]
+    },
+    {
+      "id": "pokeapi",
+      "name": "PokéAPI",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "Complete Pokémon stats, abilities, moves, and sprites.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://pokeapi.co/docs/v2",
+      "sampleEndpoint": "https://pokeapi.co/api/v2/pokemon/pikachu",
+      "tags": [
+        "pokemon",
+        "games",
+        "sprites"
+      ]
+    },
+    {
+      "id": "opentdb",
+      "name": "Open Trivia DB",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "Multiple-choice and true/false quiz questions across 20+ topics.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://opentdb.com/api_config.php",
+      "sampleEndpoint": "https://opentdb.com/api.php?amount=3&type=multiple",
+      "tags": [
+        "quiz",
+        "trivia",
+        "questions"
+      ]
+    },
+    {
+      "id": "chess-com-api",
+      "name": "Chess.com Public API",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "Player profiles, ratings, daily puzzles, and leaderboards.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.chess.com/news/view/published-data-api",
+      "sampleEndpoint": "https://api.chess.com/pub/puzzle",
+      "tags": [
+        "chess",
+        "puzzle",
+        "games"
+      ]
+    },
+    {
+      "id": "rawg-api",
+      "name": "RAWG Video Games DB",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "500,000+ video games, screenshots, genres, and platforms.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "20k req/mo Free",
+      "docsUrl": "https://rawg.io/apidocs",
+      "sampleEndpoint": "https://api.rawg.io/api/games",
+      "tags": [
+        "games",
+        "gaming",
+        "database"
+      ]
+    },
+    {
+      "id": "adviceslip",
+      "name": "Advice Slip API",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "Random short advice slips for lightweight UI demo cards.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://api.adviceslip.com/",
+      "sampleEndpoint": "https://api.adviceslip.com/advice",
+      "tags": [
+        "quotes",
+        "advice",
+        "random"
+      ]
+    },
+    {
+      "id": "jokeapi",
+      "name": "JokeAPI",
+      "category": "games",
+      "categoryName": "Games & Trivia",
+      "description": "Programming and general jokes with safe-mode filtering.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "120 req/min Free",
+      "docsUrl": "https://v2.jokeapi.dev/",
+      "sampleEndpoint": "https://v2.jokeapi.dev/joke/Programming?safe-mode&type=single",
+      "tags": [
+        "jokes",
+        "programming",
+        "fun"
+      ]
+    },
+    {
+      "id": "themealdb",
+      "name": "TheMealDB",
+      "category": "food-health",
+      "categoryName": "Food, Recipes & Health",
+      "description": "Meal recipes, ingredients, categories, and step-by-step instructions.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Test Key (1)",
+      "docsUrl": "https://www.themealdb.com/api.php",
+      "sampleEndpoint": "https://www.themealdb.com/api/json/v1/1/search.php?s=curry",
+      "tags": [
+        "recipes",
+        "food",
+        "cooking"
+      ]
+    },
+    {
+      "id": "thecocktaildb",
+      "name": "TheCocktailDB",
+      "category": "food-health",
+      "categoryName": "Food, Recipes & Health",
+      "description": "Drink and mocktail recipes with ingredients and thumbnails.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Test Key (1)",
+      "docsUrl": "https://www.thecocktaildb.com/api.php",
+      "sampleEndpoint": "https://www.thecocktaildb.com/api/json/v1/1/filter.php?a=Non_Alcoholic",
+      "tags": [
+        "drinks",
+        "recipes",
+        "beverages"
+      ]
+    },
+    {
+      "id": "openfoodfacts",
+      "name": "Open Food Facts",
+      "category": "food-health",
+      "categoryName": "Food, Recipes & Health",
+      "description": "Barcode lookup for food nutrition facts, ingredients, and allergens.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+      "sampleEndpoint": "https://world.openfoodfacts.org/api/v2/product/737628064502.json",
+      "tags": [
+        "nutrition",
+        "barcode",
+        "food"
+      ]
+    },
+    {
+      "id": "spoonacular",
+      "name": "Spoonacular Food API",
+      "category": "food-health",
+      "categoryName": "Food, Recipes & Health",
+      "description": "Recipe search, meal planning, and nutrition analysis.",
+      "auth": "API Key",
+      "cors": "Yes",
+      "freeTier": "Free Points/Day",
+      "docsUrl": "https://spoonacular.com/food-api/docs",
+      "sampleEndpoint": "https://api.spoonacular.com/recipes/complexSearch",
+      "tags": [
+        "recipes",
+        "nutrition",
+        "calories"
+      ]
+    },
+    {
+      "id": "openfda",
+      "name": "openFDA",
+      "category": "food-health",
+      "categoryName": "Food, Recipes & Health",
+      "description": "Public FDA datasets for drug labels, recalls, and food enforcement.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free (240 req/min)",
+      "docsUrl": "https://open.fda.gov/apis/",
+      "sampleEndpoint": "https://api.fda.gov/drug/label.json?limit=2",
+      "tags": [
+        "health",
+        "medical",
+        "fda"
+      ]
+    },
+    {
+      "id": "dog-ceo",
+      "name": "Dog CEO API",
+      "category": "animals",
+      "categoryName": "Animals & Nature",
+      "description": "Random dog photos by breed for galleries and grids.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://dog.ceo/dog-api/documentation/",
+      "sampleEndpoint": "https://dog.ceo/api/breeds/image/random",
+      "tags": [
+        "dogs",
+        "pets",
+        "images"
+      ]
+    },
+    {
+      "id": "cat-facts",
+      "name": "Cat Facts API",
+      "category": "animals",
+      "categoryName": "Animals & Nature",
+      "description": "Short random cat facts for quick demo widgets.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://catfact.ninja/",
+      "sampleEndpoint": "https://catfact.ninja/fact",
+      "tags": [
+        "cats",
+        "facts",
+        "animals"
+      ]
+    },
+    {
+      "id": "thecatapi",
+      "name": "The Cat API",
+      "category": "animals",
+      "categoryName": "Animals & Nature",
+      "description": "Cat breeds, temperament info, and high-res photos.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "Free Tier Available",
+      "docsUrl": "https://developers.thecatapi.com/",
+      "sampleEndpoint": "https://api.thecatapi.com/v1/images/search?limit=3",
+      "tags": [
+        "cats",
+        "breeds",
+        "images"
+      ]
+    },
+    {
+      "id": "random-fox",
+      "name": "RandomFox API",
+      "category": "animals",
+      "categoryName": "Animals & Nature",
+      "description": "Random fox images for quick placeholder cards.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://randomfox.ca/floof/",
+      "sampleEndpoint": "https://randomfox.ca/floof/",
+      "tags": [
+        "fox",
+        "animals",
+        "images"
+      ]
+    },
+    {
+      "id": "inaturalist",
+      "name": "iNaturalist API",
+      "category": "animals",
+      "categoryName": "Animals & Nature",
+      "description": "Citizen-science wildlife observations and species photos.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://api.inaturalist.org/v1/docs/",
+      "sampleEndpoint": "https://api.inaturalist.org/v1/observations?per_page=3",
+      "tags": [
+        "wildlife",
+        "nature",
+        "observations"
+      ]
+    },
+    {
+      "id": "jsonplaceholder",
+      "name": "JSONPlaceholder",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "Fake REST API for prototyping posts, comments, users, and todos.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://jsonplaceholder.typicode.com/",
+      "sampleEndpoint": "https://jsonplaceholder.typicode.com/posts?_limit=3",
+      "tags": [
+        "mock",
+        "rest",
+        "crud"
+      ]
+    },
+    {
+      "id": "dummyjson",
+      "name": "DummyJSON",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "Mock endpoints for products, users, quotes, recipes, and pagination.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://dummyjson.com/docs",
+      "sampleEndpoint": "https://dummyjson.com/products?limit=3",
+      "tags": [
+        "mock",
+        "products",
+        "pagination"
+      ]
+    },
+    {
+      "id": "randomuser",
+      "name": "Random User Generator",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "Generates realistic user profiles, addresses, and avatars.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://randomuser.me/documentation",
+      "sampleEndpoint": "https://randomuser.me/api/?results=2",
+      "tags": [
+        "users",
+        "avatars",
+        "mock"
+      ]
+    },
+    {
+      "id": "httpbin",
+      "name": "httpbin",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "HTTP request & response debugger for headers, status, and delays.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://httpbin.org/",
+      "sampleEndpoint": "https://httpbin.org/get",
+      "tags": [
+        "http",
+        "headers",
+        "debugging"
+      ]
+    },
+    {
+      "id": "postman-echo",
+      "name": "Postman Echo",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "Echo service to test GET, POST, headers, and query params.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.postman.com/postman/published-postman-templates/documentation/ae2ja6x/postman-echo",
+      "sampleEndpoint": "https://postman-echo.com/get?foo=bar",
+      "tags": [
+        "http",
+        "echo",
+        "testing"
+      ]
+    },
+    {
+      "id": "dicebear-api",
+      "name": "DiceBear Avatars",
+      "category": "mock",
+      "categoryName": "Mock & Test Data",
+      "description": "Deterministic SVG user avatars from any seed string.",
+      "auth": "None",
+      "cors": "Yes",
+      "freeTier": "100% Free",
+      "docsUrl": "https://www.dicebear.com/how-to-use/http-api/",
+      "sampleEndpoint": "https://api.dicebear.com/9.x/initials/svg?seed=Yash",
+      "tags": [
+        "avatars",
+        "svg",
+        "profile"
+      ]
+    }
+  ]
+}
